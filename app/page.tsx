@@ -1,65 +1,87 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ScrollProvider } from "@/components/ScrollContext";
+import { NavBar } from "@/components/NavBar";
+import { HeroSection } from "@/components/HeroSection";
+import { AboutSection } from "@/components/AboutSection";
+import { SectionCard } from "@/components/SectionCard";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <ScrollProvider>
+      <NavBar />
+      <HeroSection />
+
+      <main className="bg-matte-black text-foreground">
+        <div className="mx-auto max-w-3xl px-4 py-16 sm:py-24 space-y-12">
+          <AboutSection />
+
+          <SectionCard id="projects" title="Recent Projects" imageSrc="/code.jpg">
+            <ul className="space-y-3">
+              <li>
+                <a
+                  href="https://www.medboard.design/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-gold hover:underline"
+                >
+                  MedBoard.Design
+                </a>
+                {" "}— Digital communication board designer.
+              </li>
+              <li>
+                <a
+                  href="https://juliantime.vercel.app/radio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-gold hover:underline"
+                >
+                  Julian Time / Radio
+                </a>
+                {" "}— Quick reference for Military Time.
+              </li>
+              <li>
+                <a
+                  href="https://affirmation-calendar.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-gold hover:underline"
+                >
+                  Affirmation Calendar
+                </a>
+                {" "}— AI affirmation calendar. Subscribe via your calendar app using the URL.
+              </li>
+            </ul>
+          </SectionCard>
+
+          <SectionCard id="writing" title="Writing" imageSrc="/write.jpg">
+            <div className="pt-2">
+              <Link
+                href="/blog/from-angels-to-the-apocalypse"
+                className="font-mono text-gold hover:underline"
+              >
+                From Angels to the Apocalypse
+              </Link>
+            </div>
+          </SectionCard>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="mx-auto max-w-3xl px-4 pt-6 pb-8">
+          <iframe
+            title="Spotify playlist"
+            className="w-full rounded-xl"
+            src="https://open.spotify.com/embed/playlist/37i9dQZEVXd6aafDZLj1tG?utm_source=generator&theme=0"
+            width="100%"
+            height="352"
+            frameBorder="0"
+            allowFullScreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+          />
         </div>
+
+        <Footer />
       </main>
-    </div>
+    </ScrollProvider>
   );
 }
