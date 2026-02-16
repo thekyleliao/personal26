@@ -13,7 +13,7 @@ export function RadioUnit({
     <div
       className={`
         relative rounded-xl border border-gold/25 bg-slate-800/90
-        ${isLarge ? "p-6 sm:p-10 w-[min(94vw,480px)]" : "p-2 sm:p-3 w-[min(200px,36vw)]"}
+        ${isLarge ? "p-6 sm:p-10 w-[min(96vw,560px)]" : "p-2 sm:p-3 w-[min(200px,36vw)]"}
       `}
     >
       <LedDisplay size={size} />
