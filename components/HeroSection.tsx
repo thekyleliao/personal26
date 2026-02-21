@@ -15,9 +15,9 @@ export function HeroSection() {
       aria-label="Hero"
     >
       <div className="hero-gold-fuzz absolute inset-0 pointer-events-none" aria-hidden />
-      <div className="relative flex flex-col items-center justify-center scale-110 sm:scale-125">
+      <div className="relative flex flex-col items-center justify-center w-full max-w-full scale-100 sm:scale-105 md:scale-110 lg:scale-[1.15] px-2 sm:px-4">
         <RadioUnit size="large" />
-        <p className="tagline-breathe mt-6 text-center font-mono text-base sm:text-lg text-gold tracking-wide">
+        <p className="tagline-breathe mt-6 text-center font-mono text-sm sm:text-base md:text-lg text-gold tracking-wide max-w-[90vw]">
           Born to Build, Forced to Engineer.
         </p>
         <p className="mt-2 font-mono text-sm text-slate-light tracking-widest uppercase">

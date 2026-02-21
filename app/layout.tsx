@@ -23,9 +23,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth overflow-x-hidden">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased bg-matte-black text-foreground`}
+        className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased bg-matte-black text-foreground overflow-x-hidden`}
       >
         {children}
       </body>

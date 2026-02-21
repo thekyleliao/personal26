@@ -119,7 +119,7 @@ export function LedDisplay({ size = "large" }: { size?: "large" | "small" }) {
       <div
         className="relative font-mono font-bold tracking-[0.2em] text-gold text-center select-none"
         style={{
-          fontSize: isLarge ? "clamp(1.4rem, 8vw, 2.75rem)" : "clamp(0.6rem, 2.5vw, 0.85rem)",
+          fontSize: isLarge ? "clamp(1.1rem, 5.5vw, 2.75rem)" : "clamp(0.55rem, 2.2vw, 0.85rem)",
         }}
       >
         {displayValue || "\u00A0"}

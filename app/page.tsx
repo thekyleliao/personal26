@@ -13,7 +13,7 @@ export default function Home() {
       <HeroSection />
 
       <main className="bg-matte-black text-foreground">
-        <div className="mx-auto max-w-3xl px-4 py-16 sm:py-24 space-y-12">
+        <div className="mx-auto w-full max-w-3xl px-3 sm:px-4 py-12 sm:py-16 md:py-24 space-y-10 sm:space-y-12 min-w-0">
           <AboutSection />
 
           <SectionCard id="projects" title="Recent Projects" imageSrc="/code.jpg">
@@ -66,7 +66,7 @@ export default function Home() {
           </SectionCard>
         </div>
 
-        <div className="mx-auto max-w-3xl px-4 pt-6 pb-8">
+        <div className="mx-auto w-full max-w-3xl px-3 sm:px-4 pt-6 pb-8 min-w-0">
           <iframe
             title="Spotify playlist"
             className="w-full rounded-xl"

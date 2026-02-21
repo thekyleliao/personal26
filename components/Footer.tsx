@@ -9,8 +9,8 @@ const LINKS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-gold/20 py-8 px-4">
-      <nav className="flex items-center justify-center gap-8">
+    <footer className="border-t border-gold/20 py-6 sm:py-8 px-3 sm:px-4">
+      <nav className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8">
         {LINKS.map(({ href, label }) => (
           <a
             key={label}

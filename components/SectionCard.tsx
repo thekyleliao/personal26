@@ -16,7 +16,7 @@ export function SectionCard({
   return (
     <section
       id={id}
-      className="relative rounded-lg bg-matte-black/60 p-6 sm:p-8"
+      className="relative rounded-lg bg-matte-black/60 p-4 sm:p-6 md:p-8 min-w-0"
     >
       <div className="crt-scanlines" aria-hidden />
       <div className="relative overflow-hidden bg-slate-800/50 aspect-video flex items-center justify-center">
